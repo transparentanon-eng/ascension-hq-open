@@ -1,0 +1,17 @@
+#galaxy-launch { margin-block: 0 .9rem; }
+#galaxy { background: #101b27; border: 1px solid #45576a; color: #e1eaf0; }
+#galaxy h2, #galaxy h3 { color: #f3dbad; margin-block: 0 .45rem; }
+#galaxy p { margin-block: .35rem .8rem; }
+#galaxy .muted, #galaxy .galaxy-key { color: #b7c8d5; }
+#galaxy .galaxy-head { display: flex; flex-wrap: wrap; gap: .65rem 1rem; align-items: start; justify-content: space-between; }
+#galaxy .galaxy-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(.8rem, 2vw, 1.5rem); }
+#galaxy-map { display: block; width: 100%; height: clamp(220px, 34vw, 410px); border-radius: 8px; background: #080e19; cursor: crosshair; }
+#galaxy .galaxy-controls { margin-block: .55rem; }
+#galaxy .galaxy-worlds { margin: 0 0 .85rem; }
+#galaxy [data-world][aria-pressed=true] { background: #ebd5a7; border-color: #ebd5a7; color: #17202a; }
+#galaxy-detail { border-block-start: 1px solid #45576a; padding-block-start: .8rem; overflow-wrap: anywhere; }
+#galaxy-detail ul { margin: .5rem 0 1rem; padding-inline-start: 1.25rem; }
+#galaxy-detail li + li { margin-block-start: .35rem; }
+#galaxy .galaxy-key { font-size: .9rem; }
+#galaxy-lab { border-block-start: 1px solid #45576a; padding-block-start: .8rem; }
+@media (max-width: 790px) { #galaxy .galaxy-grid { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,26 @@
+# Default deny: this installation also contains personal state and generated pages.
+/*
+!/.gitignore
+!/build.py
+!/hq_backend.py
+!/hq-ui.js
+!/hq.css
+!/hq-polish.css
+!/limitless-engine.js
+!/limitless-ui.js
+!/limitless.css
+!/action-first.js
+!/action-first.css
+!/galaxy.js
+!/galaxy.css
+!/simulator-rank.js
+!/simulator-rank.css
+!/simulator-fitting.js
+!/simulator-fitting.css
+!/skills-upgrade.js
+!/skills-upgrade.css
+!/development-engine.js
+!/development-engine.css
+!/test-development-engine.cjs
+!/test-development-browser.py
+!/limitless-browser-check.py

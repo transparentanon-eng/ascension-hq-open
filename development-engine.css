@@ -1,0 +1,11 @@
+#development-map > summary { font-weight:700; }
+#development-map p { max-inline-size:68ch; overflow-wrap:anywhere; }
+#development-map .row { margin-block:.6rem; }
+#development-map [aria-pressed=true] { background:#d5e4bc; color:#14241a; }
+.development-layers { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr)); gap:.5rem; }
+.development-layers div { border-block-start:1px solid #6a7c67; padding-block-start:.4rem; }
+.development-layers dd { margin:0; }
+#development-form textarea { display:block; width:min(100%,40rem); box-sizing:border-box; margin-block:.4rem; }
+#development-form label { max-inline-size:100%; }
+#development-form select { max-inline-size:100%; }
+#development-map li { overflow-wrap:anywhere; }

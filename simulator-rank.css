@@ -1,0 +1,9 @@
+#rank-track progress { display:block; inline-size:min(100%,28rem); accent-color:#b7d6a7; margin-block:.8rem; }
+#rank-roadmap { margin-block-start:.8rem; }
+.rank-bands { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:.85rem; }
+.rank-bands section { min-inline-size:0; border-block-start:1px solid #506254; padding-block-start:.45rem; }
+.rank-bands h3 { margin:.2rem 0 .45rem; }
+.rank-bands small { font-weight:400; font-size:.75rem; margin-inline-start:.35rem; }
+.rank-bands ol { list-style:none; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.3rem; padding:0; margin:0; }
+.rank-bands li { font-size:.75rem; text-align:center; border:1px solid #506254; border-radius:.25rem; padding:.28rem .12rem; }
+.rank-bands li[aria-current] { background:#d6e6c7; color:#15251b; font-weight:700; }

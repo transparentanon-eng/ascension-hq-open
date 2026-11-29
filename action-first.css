@@ -1,0 +1,11 @@
+#action-first { border-color: #517560; }
+#action-setup { margin-block-start: .7rem; }
+#action-first label { display: block; margin-block: .55rem .25rem; }
+#action-place, #action-proof { max-inline-size: 100%; }
+#action-proof { inline-size: min(100%, 34rem); box-sizing: border-box; }
+#action-first .action-feedback { padding-block-end: .65rem; border-block-end: 1px solid #517560; }
+#action-first h2 { margin-block: 0 .45rem; }
+#action-first p { margin-block: .35rem .75rem; overflow-wrap: anywhere; }
+#action-first .action-quest { font-weight: 700; }
+#action-first .action-options { margin-block-start: .65rem; }
+#action-clock { display: block; font-size: 1.2rem; font-variant-numeric: tabular-nums; }
